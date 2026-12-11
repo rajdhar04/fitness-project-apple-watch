@@ -1,9 +1,11 @@
 # FITNESS PROJECT – APPLE WATCH
 
 ## 1. Project Overview
+
 This project focuses on analyzing Apple Watch fitness data using Python and NumPy. It explores daily activity patterns, step counts, mood, calories burned, sleep duration, activity status, and weight.
 
 ## 2. Project Objectives
+
 - Analyze daily step counts.
 - Understand mood patterns.
 - Examine calories burned.
@@ -12,7 +14,8 @@ This project focuses on analyzing Apple Watch fitness data using Python and NumP
 - Study weight data.
 
 ## 3. Dataset Description
-The dataset contains the following attributes:
+
+The dataset (`fitness.txt`) contains the following attributes:
 
 - Date
 - Step Count
@@ -22,13 +25,27 @@ The dataset contains the following attributes:
 - Activity Status
 - Weight
 
-## 4. Tools & Technologies
+## 4. Dataset Setup
+
+The dataset is available in this repository as `fitness.txt`.
+
+To run this project:
+
+1. Download `Fitness_Project_Apple_Watch.ipynb`.
+2. Download `fitness.txt`.
+3. Keep both files in the same folder.
+4. Open the notebook in Google Colab or Jupyter Notebook.
+5. Execute the notebook cells sequentially.
+
+## 5. Tools & Technologies
+
 - Python
 - NumPy
 - Google Colab
 - GitHub
 
-## 5. Data Processing
+## 6. Data Processing
+
 - Imported the NumPy library.
 - Loaded fitness data using NumPy.
 - Explored array dimensions and shape.
@@ -37,7 +54,8 @@ The dataset contains the following attributes:
 - Applied Boolean indexing.
 - Replaced numeric codes with meaningful labels.
 
-## 6. NumPy Concepts Used
+## 7. NumPy Concepts Used
+
 - NumPy Arrays
 - Array Dimensions (`ndim`)
 - Array Shape (`shape`)
@@ -47,13 +65,16 @@ The dataset contains the following attributes:
 - Boolean Indexing
 - Conditional Value Replacement
 
-## 7. Project Notebook
+## 8. Project Notebook
+
 The complete Python implementation is available in:
 
 `Fitness_Project_Apple_Watch.ipynb`
 
-## 8. Conclusion
+## 9. Conclusion
+
 This project demonstrates the use of Python and NumPy for loading, processing, transforming, and analyzing fitness-related data.
 
 ## Author
+
 Raj Kunwar Dhar
